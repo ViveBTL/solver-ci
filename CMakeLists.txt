@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 11)
 
 add_executable(solver solver.cpp)
 
-# Подключаем CPack для создания пакетов
+
 include(CPack)
 
-# Дополнительные настройки CPack будут в отдельном файле
+
