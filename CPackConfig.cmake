@@ -1,0 +1,4 @@
+set(CPACK_PACKAGE_NAME "solver")
+set(CPACK_PACKAGE_VERSION "1.0.0")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "Quadratic equation solver")
+set(CPACK_GENERATOR "DEB;RPM;DragNDrop;WIX")

@@ -1,0 +1,5 @@
+/home/vld/solver-ci/build/CMakeFiles/solver.dir
+/home/vld/solver-ci/build/CMakeFiles/package.dir
+/home/vld/solver-ci/build/CMakeFiles/package_source.dir
+/home/vld/solver-ci/build/CMakeFiles/edit_cache.dir
+/home/vld/solver-ci/build/CMakeFiles/rebuild_cache.dir

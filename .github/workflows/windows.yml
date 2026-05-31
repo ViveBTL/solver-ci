@@ -1,0 +1,35 @@
+name: Build Windows MSI Package
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: |
+          mkdir build
+          cd build
+          cmake ..
+      - name: Build (Release)
+        run: |
+          cd build
+          cmake --build . --config Release
+      - name: Test
+        run: |
+          cd build
+          ctest -C Release
+      - name: Create MSI
+        run: |
+          cd build
+          cpack -G WIX
+      - name: Upload MSI
+        uses: softprops/action-gh-release@v1
+        with:
+          files: build/*.msi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
